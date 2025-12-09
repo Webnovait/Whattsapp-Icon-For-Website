@@ -1,0 +1,67 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Floating Button</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/923030121242" 
+     class="whatsapp-float" 
+     target="_blank" 
+     aria-label="Chat on WhatsApp">
+     <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+          alt="WhatsApp Chat" 
+          class="whatsapp-icon">
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+CSS
+
+/* Floating WhatsApp Button Styles */
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.4);
+}
+
+.whatsapp-icon {
+  width: 35px;
+  height: 35px;
+  margin-top: 12px;
+}
+
+JS
+
+// Optional: add interactivity or tracking
+document.addEventListener('DOMContentLoaded', function() {
+  const whatsappButton = document.querySelector('.whatsapp-float');
+  
+  whatsappButton.addEventListener('click', function() {
+    console.log('WhatsApp chat opened');
+    // You could add Google Analytics tracking or animations here
+  });
+});
